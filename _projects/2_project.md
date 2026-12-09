@@ -10,7 +10,6 @@ tech:
   - python/python-original
   - jupyter/jupyter-original-wordmark
   - anaconda/anaconda-original
-
 ---
 
 **Fluffy** is an ontology alignment system built for the IN3067/INM713 Web Semantics and Knowledge Graphs coursework. It combines lexical and semantic embedding matching to produce alignments in Turtle (`.ttl`) format, supporting all five OWL alignment predicates.
@@ -28,13 +27,13 @@ tech:
 
 ## Key Results
 
-| Track | Avg F-score | Note |
-|---|---|---|
-| Conference | ~0.37 | Best track - English, readable labels |
-| Digital Humanities | ~0.35 | Required SKOS label support fix |
-| Anatomy | 0.278 | High recall (0.85), low precision |
-| Bio-ML | ~0.11 | Large ontologies, very high recall but poor precision |
-| Knowledge Graph | ~0.008 | No `rdfs:label` annotations - label-driven approach fails |
+| Track              | Avg F-score | Note                                                      |
+| ------------------ | ----------- | --------------------------------------------------------- |
+| Conference         | ~0.37       | Best track - English, readable labels                     |
+| Digital Humanities | ~0.35       | Required SKOS label support fix                           |
+| Anatomy            | 0.278       | High recall (0.85), low precision                         |
+| Bio-ML             | ~0.11       | Large ontologies, very high recall but poor precision     |
+| Knowledge Graph    | ~0.008      | No `rdfs:label` annotations - label-driven approach fails |
 
 ---
 
