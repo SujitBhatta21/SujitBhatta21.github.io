@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "Download the PDF version above, or browse the full CV below (Below might be outdated reference the pdf icon for latest batch).",
+          description: "Download the PDF version above, or browse the full CV below.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
