@@ -11,7 +11,7 @@ profile:
   more_info: >
     <p>Sujit Bhatta</p>
     <p>London, UK</p>
-    <p>Ethnicity: Nepalese</p>
+    <p><spam>Ethnicity  : Nepalese</spam></p>
     <p>Nationality: British</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
