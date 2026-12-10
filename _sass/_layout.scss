@@ -40,6 +40,31 @@ body.sticky-bottom-footer {
   }
 }
 
+// About page: keep the social section at the bottom of the window when the
+// content is short. On longer content it simply follows the text.
+body.about-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  > .container {
+    display: flex;
+    flex: 1 0 auto;
+    flex-direction: column;
+  }
+
+  .post {
+    display: flex;
+    flex: 1 0 auto;
+    flex-direction: column;
+  }
+
+  .social {
+    margin-top: auto;
+    padding-top: 2rem;
+  }
+}
+
 // Content layout uses Bootstrap's grid system with responsive columns
 // Main content flows naturally through container-mt-5 and Bootstrap grid classes
 // See _layouts/default.liquid and _includes/projects.liquid for examples
