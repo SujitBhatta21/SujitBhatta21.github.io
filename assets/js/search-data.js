@@ -453,7 +453,7 @@ ninja.data = [{
         title: 'X',
         section: 'Socials',
         handler: () => {
-          window.open("https://twitter.com/SecretlyCreated", "_blank");
+          window.open("https://twitter.com/SujitMinimalist", "_blank");
         },
       },{
         id: 'social-github',
