@@ -9,6 +9,7 @@ profile:
   image: graduating_headshot.jpeg
   image_circular: false # crops the image to make it circular
   more_info: >
+    <p>Sujit Bhatta</p>
     <p>London, UK</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
