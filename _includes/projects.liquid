@@ -20,7 +20,12 @@
         {% if project.tech %}
           <div style="margin-top: auto; display: flex; flex-direction: row; justify-content: center; align-items: center; gap: 8px; padding-top: 10px; flex-wrap: wrap;">
             {% for icon in project.tech %}
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/{{ icon }}.svg" alt="{{ icon }}" title="{{ icon | split: '/' | first }}" style="width: 28px !important; height: 28px; display: inline-block; flex-shrink: 0;"/>
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/{{ icon }}.svg"
+                alt="{{ icon }}"
+                title="{{ icon | split: '/' | first }}"
+                style="width: 28px !important; height: 28px; display: inline-block; flex-shrink: 0;"
+              />
             {% endfor %}
           </div>
         {% endif %}

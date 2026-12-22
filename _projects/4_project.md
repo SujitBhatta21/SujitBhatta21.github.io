@@ -21,10 +21,12 @@ A group machine learning coursework (IN3063) with two tasks: CIFAR-10 image clas
 ## Tasks
 
 **Task 1 - CIFAR-10 Classification**
+
 - Dataset: 60,000 32×32 colour images across 10 classes
 - Built and trained a CNN from scratch with Conda environment management
 
 **Task 2 - Lung & Colon Cancer Detection**
+
 - Dataset: 25,000 histopathological images across 5 classes (lung: aca, n, scc; colon: aca, n)
 - CNN model trained on CUDA 13.0 with PyTorch via Anaconda Navigator
 

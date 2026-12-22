@@ -1,14 +1,7 @@
 name: Render a CV
 on:
-  push:
-    branches:
-      - main
-      - master
-    paths:
-      - "_data/cv.yml"
-      - "assets/rendercv/design.yaml"
-      - "assets/rendercv/locale.yaml"
-      - "assets/rendercv/settings.yaml"
+  # Push trigger disabled: cv.yml uses `label`/`image` for the website CV page,
+  # which RenderCV rejects, and the PDF CV is maintained by hand.
   workflow_call:
   workflow_dispatch:
 permissions:

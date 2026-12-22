@@ -17,9 +17,9 @@ A platformer puzzle game recreating the classic Nokia Bounce experience in Java 
 ## Features
 
 - **3 ball modes** switchable with `M`:
-  - *Bounce* - balanced movement and jump
-  - *Rock Ball* - breaks glass obstacles, slower with higher gravity
-  - *Beach Ball* - lighter, reduced gravity, longer air time
+  - _Bounce_ - balanced movement and jump
+  - _Rock Ball_ - breaks glass obstacles, slower with higher gravity
+  - _Beach Ball_ - lighter, reduced gravity, longer air time
 - **3 levels** - Levels 1–2 are static puzzle-platform layouts; Level 3 is a scrolling screen with a boss fight
 - **Full JavaDoc** documentation across all classes
 

@@ -6,4 +6,3 @@ related_posts: false
 ---
 
 I came to the UK. The beginning of my journey.
-

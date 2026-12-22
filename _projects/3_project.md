@@ -19,11 +19,11 @@ A Computer Vision coursework (IN3060/INM460) comparing three model architectures
 
 ## Models Compared
 
-| Model | Accuracy | Macro F1 | Size |
-|---|---|---|---|
-| HOG + LBP + SVM | 71% | 0.70 | 35.7 MB |
-| HOG + MLP | 69% | 0.67 | 3.6 MB |
-| CNN ResNet18 | **72%** | **0.70** | 42.7 MB |
+| Model           | Accuracy | Macro F1 | Size    |
+| --------------- | -------- | -------- | ------- |
+| HOG + LBP + SVM | 71%      | 0.70     | 35.7 MB |
+| HOG + MLP       | 69%      | 0.67     | 3.6 MB  |
+| CNN ResNet18    | **72%**  | **0.70** | 42.7 MB |
 
 **Best model:** ResNet18 with transfer learning. Selected over SVM (same accuracy) because its confusion matrix showed zero Child↔Senior misclassifications, demonstrating meaningful age-ordering rather than random error.
 

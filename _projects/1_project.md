@@ -25,7 +25,7 @@ An interactive educational web application built for the **Anti-Apartheid Legacy
 
 ## Features
 
-- **9 interactive Shards** - puzzle-gated learning modules covering apartheid history across three narrative tracks: *Apartheid (South Africa)*, *UK Actions*, and *Global Solidarity*
+- **9 interactive Shards** - puzzle-gated learning modules covering apartheid history across three narrative tracks: _Apartheid (South Africa)_, _UK Actions_, and _Global Solidarity_
 - **10 puzzle types** - Fill-in-the-Blank, Jigsaw, Redacted Reveal, Drag & Categorise, Decision Tree, Audio Matching, and more
 - **Progressive unlock system** - users must complete shards sequentially
 - **User accounts** - register/login with auto-generated usernames; progress is saved per user

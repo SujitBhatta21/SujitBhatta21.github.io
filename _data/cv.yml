@@ -1,7 +1,7 @@
 cv:
   name: Sujit Bhatta
-  label: First-Class BSc Computer Science Graduate
-  email: Bhattasujit9@gmail.com
+  label: First-Class BSc Computer Science Graduate | Data Engineering
+  email: SujitBhatta@proton.me
   phone: "+44 7305 108715"
   location: London, UK
   website: https://sujitbhatta21.github.io/
@@ -14,16 +14,28 @@ cv:
       username: sujit-bhatta-11aa38232
 
   sections:
+    Profile:
+      - bullet: First Class Computer Science graduate with hands-on project experience in batch ETL using Databricks, PySpark and SQL, including data transformation, validation and workflow orchestration. Additional experience in backend development, relational databases and cloud deployment.
+
+    Skills:
+      - name: Languages
+        keywords: [Python, SQL, Java, JavaScript]
+      - name: Data Engineering
+        keywords: [Databricks, PySpark, Spark SQL, Delta Lake, Unity Catalog, Lakeflow Jobs, ETL, Medallion Architecture, Parquet]
+      - name: Databases & Cloud
+        keywords: [PostgreSQL, Microsoft Azure, Azure Blob Storage]
+      - name: Tools
+        keywords: [Git, Docker, Power BI, CI/CD, Unit Testing]
+
     Experience:
       - company: Anti-Apartheid Legacy Centre
-        position: Placement Full-Stack Developer (Volunteer)
+        position: Placement Full Stack Developer
         location: UK
         start_date: 2025-10-01
         end_date: 2026-04-01
         highlights:
-          - Built a full-stack educational web application using React (TypeScript), Spring Boot, and PostgreSQL, implementing authentication, role-based authorisation, and secure data access for protected user information.
-          - Implemented 10 interactive puzzle mechanics, including fill-in-the-blank, drag-and-drop, and decision trees, tailored for learners aged 10-14.
-          - Deployed the frontend on Vercel and backend on Render with a cloud PostgreSQL database, creating a production-ready architecture.
+          - Developed an educational platform using Spring Boot, PostgreSQL and React, implementing REST APIs and role-based access control.
+          - Automated backend tests with Mockito, validated REST APIs with Postman and deployed the application using Vercel, Render and cloud PostgreSQL.
 
       - company: TELUS International AI Data Solutions
         position: Online Data Analyst (Freelance)
@@ -31,8 +43,7 @@ cv:
         start_date: 2023-08-01
         end_date: 2024-09-01
         highlights:
-          - Evaluated 1,000+ search engine queries and results across multiple platforms using proprietary tools and strict quality guidelines to measure accuracy, relevance, and groundedness.
-          - Conducted rigorous data-quality assessments on web queries, digital mapping data, audio recordings, and ad placements to improve search-model accuracy and user experience.
+          - Evaluated 1,000+ search queries and results against quality guidelines for accuracy, relevance and groundedness.
 
       - company: Sainsbury's
         position: Customer Assistant
@@ -40,23 +51,27 @@ cv:
         start_date: 2023-08-01
         end_date: present
         highlights:
-          - Appointed store representative, supporting customer service and day-to-day team operations in a high-volume retail environment.
+          - Appointed store representative, supporting customer service and day-to-day team operations.
 
     Projects:
-      - name: Cocoa Disease Inspection Platform
-        summary: "Python, FastAPI, React + TypeScript, YOLO, PostgreSQL, Azure, Docker | Jul 2026 - Present"
+      - name: E-Commerce Data Engineering Pipeline
+        summary: "Databricks, PySpark, Spark SQL, Delta Lake | Nov 2026 - Dec 2026"
         highlights:
-          - Developed a cloud-native AI inspection platform using a YOLO26n (nano) object-detection model exported to ONNX Runtime for efficient real-time CPU inference.
-          - Built a FastAPI backend integrating AI inference, PostgreSQL persistence, and Azure Blob Storage to manage inspection images and prediction metadata.
-          - Developed a React progressive web app that enables field inspectors to capture images, receive real-time diagnoses, and submit human corrections to improve dataset quality.
-          - Implemented a human-in-the-loop feedback workflow with dataset-export capabilities to support future model retraining and MLOps pipelines.
+          - Built an end-to-end batch ETL pipeline using the Medallion Architecture (Bronze, Silver and Gold) for customer, order, product and region datasets.
+          - Ingested Parquet files from Unity Catalog Volumes into managed Delta tables, applying schema validation and data quality checks.
+          - Implemented around 20 transformations and validation operations using PySpark and Spark SQL, including deduplication, null handling, business rules and audit metadata.
+          - Orchestrated ETL workflows with Lakeflow Jobs, task dependencies, parallel execution and automated triggers; integrated Gold tables with Power BI.
+
+      - name: Cocoa Disease Inspection Platform
+        summary: "FastAPI, Python, PostgreSQL, Azure Blob Storage, React | Jul 2026 - Sep 2026"
+        highlights:
+          - Built a FastAPI backend integrating YOLO/ONNX inference, PostgreSQL for prediction metadata and Azure Blob Storage for inspection images.
+          - Implemented inspector corrections and dataset export to improve data quality and support future model retraining.
 
       - name: Fluffy Ontology Alignment
-        summary: "Python, SPARQL, SBERT, Knowledge Graphs, RDF/OWL | Jan 2026 - May 2026"
+        summary: "Python, SPARQL, SBERT, RDF/OWL | Jan 2026 - May 2026"
         highlights:
-          - Designed an ontology-alignment system combining lexical (ISub) and SBERT-based semantic matching across six OAEI benchmark tracks.
-          - Built semantic-search and SPARQL pipelines to integrate structured knowledge graphs and evaluate alignment quality using precision, recall, and F-score.
-          - Exported merged ontologies and standardised reports to support interoperable data sharing.
+          - Built semantic matching and SPARQL pipelines across six OAEI benchmark tracks; evaluated alignment using precision, recall and F-score.
 
       - name: Venue-and-You
         summary: "Java, MySQL | Jan 2025 - May 2025"
@@ -71,8 +86,8 @@ cv:
         start_date: 2023-09-01
         end_date: 2026-05-01
 
-      - institution: Haydon School, Pinner
-        location: London, UK
+      - institution: Haydon School
+        location: Pinner, UK
         area: A-Levels and GCSEs
         studyType: Secondary Education
         start_date: 2019-01-01
