@@ -6,7 +6,7 @@ subtitle:
 
 profile:
   align: right
-  image: graduating_headshot.jpeg
+  image: sweater_headshot.jpeg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Sujit Bhatta</p>
